@@ -7,3 +7,6 @@ Open "ESP01_RelayTimer/ESP01_RelayTimer.ino" using Arduino IDE with board FQBN "
 
 ## Build verification
 PASS: Arduino CLI, ESP8266 Arduino core 3.1.2, board FQBN esp8266:esp8266:generic. Flash code 286,600 bytes (27%); global/static RAM 28,952 bytes (36%); instruction RAM 60,375 bytes (92%, including cache reservation). No hardware flashing or physical relay tests were performed. Check GPIO2 boot behavior and isolation on your own safe low-voltage test bench.
+
+## Browser preview
+[Open the standalone preview source](docs/index.html). Offline browser simulation extracted from embedded dashboard; on/off timer, interval settings and force-on operate on local variables only. JavaScript syntax, ranges, phase/cycle and route logic passed. It cannot control a physical relay or connect to devices.
