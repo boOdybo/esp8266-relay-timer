@@ -1,0 +1,8 @@
+build/
+*.bin
+*.elf
+*.hex
+*.log
+*.csv
+.env
+secrets.h
